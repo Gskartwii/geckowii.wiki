@@ -1,4 +1,4 @@
-# Getting Started
+### Getting Started
 Download the following
 
 Visual Studio Express C# 2008 - [http://www.microsoft.com/express/Downloads/#Visual_Studio_2008_Express_Downloads](http://www.microsoft.com/express/Downloads/#Visual_Studio_2008_Express_Downloads)
@@ -7,7 +7,7 @@ I also suggest TortoiseSVN to get the source - [http://tortoisesvn.net/downloads
 
 ----
 
-# Downloading the Source
+### Downloading the Source
 Create an empty folder somewhere.  Right click on it.  You should see an SVN Checkout... option in the context menu.
 ![](http://lh4.ggpht.com/_9N62h05A87w/TKqpB-Vi6-I/AAAAAAAAACM/G4er-u9tJaQ/s800/checkout1.JPG)
 
@@ -24,7 +24,7 @@ You should also see the Windows Explorer folder icons change to show SVN status.
 
 ---
 
-# Compiling and Running
+### Compiling and Running
 Now open Visual Studio.  Go to File -> Open Project...
 
 ![](http://lh4.ggpht.com/_9N62h05A87w/TKqpDKl9dNI/AAAAAAAAACM/WFWlU0IkQ0E/s800/vs1.JPG)
